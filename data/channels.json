@@ -1,9 +1,9 @@
 {
   "meta": {
     "schemaVersion": 2,
-    "checkedAt": "2026-11-28",
-    "generatedAt": "2026-11-28",
-    "channelCount": 228,
+    "checkedAt": "2026-12-05",
+    "generatedAt": "2026-12-05",
+    "channelCount": 229,
     "generatedBy": "Еженедельное автоматическое обновление"
   },
   "channels": [
@@ -48,7 +48,7 @@
           "publishedAt": "2023-08-16T07:27:42.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 1,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -113,7 +113,7 @@
           "publishedAt": "2022-09-13T14:58:15.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 13,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -178,7 +178,7 @@
           "publishedAt": "2025-08-12T17:38:41.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 4,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-09-25"
@@ -230,7 +230,7 @@
           "publishedAt": "2026-02-17T12:55:59.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -288,7 +288,7 @@
           "publishedAt": "2024-10-08T18:09:42.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -353,9 +353,9 @@
           "publishedAt": "2024-03-07T23:41:46.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
-      "historicalSubscribers": 3,
-      "growthSinceSnapshot": 1,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 4,
+      "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-28"
     },
     {
@@ -419,7 +419,7 @@
           "publishedAt": "2024-11-23T14:00:46.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 3,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -437,7 +437,7 @@
       "focus": "Одежда и выкройки",
       "reason": "Профильный русскоязычный кукольный автор: Одежда и выкройки.",
       "summary": "Всем привет! Увидела на просторах интернета кукол Паола Рейна и влюбилась в этих очаровательных подружек. Теперь с удовольствием вяжу для них, пишу МК по вязанию для кукол, в основном, для Паола Рейна, а так же для Готц, ростом 50 см.",
-      "subscribers": 44,
+      "subscribers": 45,
       "postsCount": 28,
       "lastPostAt": "2026-08-15T15:23:50.000Z",
       "lastPostTitle": "МК \"Детский сад: старшая группа\" по вязанию крючком для кукол Паола Рейна ростом 32-34 см",
@@ -484,10 +484,10 @@
           "publishedAt": "2026-01-05T11:55:27.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 44,
-      "growthSinceSnapshot": 0,
-      "lastObservedGrowthDate": "2026-08-21"
+      "growthSinceSnapshot": 1,
+      "lastObservedGrowthDate": "2026-12-05"
     },
     {
       "slug": "lisika.doll",
@@ -524,7 +524,7 @@
       "maxOneOffPriceRub": null,
       "oneOffCountRecent": 0,
       "oneOffItems": [],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -564,7 +564,7 @@
           "publishedAt": "2024-05-09T08:53:29.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 4,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -582,7 +582,7 @@
       "focus": "Авторские и арт-куклы",
       "reason": "Профильный русскоязычный кукольный автор: Авторские и арт-куклы.",
       "summary": "Куклы ручной работы. Основные темы: Авторские и арт-куклы.",
-      "subscribers": 4,
+      "subscribers": 6,
       "postsCount": 2,
       "lastPostAt": "2023-04-05T10:29:28.000Z",
       "lastPostTitle": "Курс \"Неразлучники\"",
@@ -609,10 +609,10 @@
           "publishedAt": "2023-03-30T12:47:47.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 4,
-      "growthSinceSnapshot": 0,
-      "lastObservedGrowthDate": "2026-08-29"
+      "growthSinceSnapshot": 2,
+      "lastObservedGrowthDate": "2026-12-05"
     },
     {
       "slug": "annakorolevamk",
@@ -650,7 +650,7 @@
           "publishedAt": "2025-11-14T15:12:32.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -715,7 +715,7 @@
           "publishedAt": "2025-07-18T20:14:46.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 76,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -780,7 +780,7 @@
           "publishedAt": "2024-11-22T23:25:41.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 32,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-10-09"
@@ -811,17 +811,17 @@
       "tierCount": 0,
       "tiers": [],
       "minOneOffPriceRub": 200,
-      "maxOneOffPriceRub": 400,
+      "maxOneOffPriceRub": 440,
       "oneOffCountRecent": 20,
       "oneOffItems": [
         {
           "title": "Мастер-класс \"АКСИНЬЯ\" для кукол Llorens 42 см.",
-          "priceRub": 340,
+          "priceRub": 440,
           "publishedAt": "2026-10-23T09:18:29.000Z"
         },
         {
           "title": "Мастер-класс \"АКСИНЬЯ\"",
-          "priceRub": 340,
+          "priceRub": 440,
           "publishedAt": "2026-10-08T13:10:20.000Z"
         },
         {
@@ -845,7 +845,7 @@
           "publishedAt": "2025-10-29T11:52:00.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 48,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-21"
@@ -911,7 +911,7 @@
           "publishedAt": "2024-07-03T19:18:16.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 7,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -930,9 +930,9 @@
       "reason": "Профильный русскоязычный кукольный автор: Миниатюра 1:6.",
       "summary": "Детский иллюстратор. Основные темы: Миниатюра 1:6.",
       "subscribers": 2,
-      "postsCount": 141,
-      "lastPostAt": "2026-11-23T05:48:24.000Z",
-      "lastPostTitle": "Детская книжная иллюстрация",
+      "postsCount": 142,
+      "lastPostAt": "2026-11-30T05:00:32.000Z",
+      "lastPostTitle": "Персонажи для рождественской выставки",
       "paymentTypes": [
         "one-off"
       ],
@@ -976,7 +976,7 @@
           "publishedAt": "2026-03-28T13:22:40.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 2,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -1048,7 +1048,7 @@
           "publishedAt": "2023-06-05T03:55:35.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 6,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -1132,7 +1132,7 @@
           "publishedAt": "2024-08-03T09:00:00.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 13,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -1205,7 +1205,7 @@
           "publishedAt": "2022-12-28T09:51:14.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 3,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -1277,7 +1277,7 @@
           "publishedAt": "2023-08-06T11:36:00.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 22,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -1334,7 +1334,7 @@
           "publishedAt": "2024-01-08T07:44:51.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 11,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-14"
@@ -1400,7 +1400,7 @@
           "publishedAt": "2026-07-29T10:31:09.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 50,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-21"
@@ -1419,10 +1419,10 @@
       "focus": "Barbie / Fashion dolls; Коллекционирование / обзоры",
       "reason": "Профильный русскоязычный кукольный автор: Barbie / Fashion dolls; Коллекционирование / обзоры.",
       "summary": "Привет всем! Вы на канале взрослый коллекционер. А это значит куклы - это ваша страсть. Наш канал будет интересен всем. Тем, кто уже охвачен \"кукольной лихорадкой\". и тем, кто только в начале пути. Наши коллекции регулярно пополняются новенькими куклами, и мы хотим поделиться с вами эмоциями от своих приобретений. Сверх задач ни себе, ни вам не ставим. Поэтому заваривайте чаёк, и нажимайте кнопку \"начать просмотр\".",
-      "subscribers": 107,
-      "postsCount": 591,
-      "lastPostAt": "2026-11-26T23:01:47.000Z",
-      "lastPostTitle": "ура новый ролик",
+      "subscribers": 108,
+      "postsCount": 595,
+      "lastPostAt": "2026-12-03T10:19:15.000Z",
+      "lastPostTitle": "Адвент календарь день 3",
       "paymentTypes": [
         "subscription"
       ],
@@ -1456,10 +1456,10 @@
       "maxOneOffPriceRub": null,
       "oneOffCountRecent": 0,
       "oneOffItems": [],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 107,
-      "growthSinceSnapshot": 0,
-      "lastObservedGrowthDate": null
+      "growthSinceSnapshot": 1,
+      "lastObservedGrowthDate": "2026-12-05"
     },
     {
       "slug": "viktoriyalinskaya",
@@ -1529,7 +1529,7 @@
           "publishedAt": "2024-01-05T11:52:00.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 84,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -1594,7 +1594,7 @@
           "publishedAt": "2025-08-18T07:41:30.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 27,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-10-16"
@@ -1614,9 +1614,9 @@
       "reason": "Профильный русскоязычный кукольный автор: Blythe; Одежда и выкройки.",
       "summary": "Выкройки одежды для кукол. Основные темы: Blythe; Одежда и выкройки.",
       "subscribers": 112,
-      "postsCount": 182,
-      "lastPostAt": "2026-11-24T11:19:49.000Z",
-      "lastPostTitle": "мини Миа23см. Выкройка куртки",
+      "postsCount": 183,
+      "lastPostAt": "2026-12-03T10:43:14.000Z",
+      "lastPostTitle": "Выкройка комбинезона для Паолы",
       "paymentTypes": [
         "one-off"
       ],
@@ -1629,6 +1629,11 @@
       "maxOneOffPriceRub": 400,
       "oneOffCountRecent": 59,
       "oneOffItems": [
+        {
+          "title": "Выкройка комбинезона для Паолы",
+          "priceRub": 250,
+          "publishedAt": "2026-12-03T10:43:14.000Z"
+        },
         {
           "title": "мини Миа23см. Выкройка куртки",
           "priceRub": 200,
@@ -1653,14 +1658,9 @@
           "title": "Gotz50. Мастер-класс и выкройка.",
           "priceRub": 400,
           "publishedAt": "2026-10-04T09:19:45.000Z"
-        },
-        {
-          "title": "Выкройка Джоггеры для Блайз",
-          "priceRub": 200,
-          "publishedAt": "2026-09-20T10:23:57.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 112,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-10-23"
@@ -1733,7 +1733,7 @@
           "publishedAt": "2024-02-21T07:14:11.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 34,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-08-14"
@@ -1751,10 +1751,10 @@
       "focus": "Одежда и выкройки",
       "reason": "Профильный русскоязычный кукольный автор: Одежда и выкройки.",
       "summary": "Автор публикует материалы по темам: Одежда и выкройки.",
-      "subscribers": 456,
+      "subscribers": 466,
       "postsCount": 17,
       "lastPostAt": "2026-11-25T08:46:35.000Z",
-      "lastPostTitle": "Предзаказ на мастер-класс «Снегурочка». Файл будет доступен 1 декабря.",
+      "lastPostTitle": "Мастер-класс «Снегурочка»",
       "paymentTypes": [
         "one-off"
       ],
@@ -1768,8 +1768,8 @@
       "oneOffCountRecent": 17,
       "oneOffItems": [
         {
-          "title": "Предзаказ на мастер-класс «Снегурочка». Файл будет доступен 1 декабря.",
-          "priceRub": 480,
+          "title": "Мастер-класс «Снегурочка»",
+          "priceRub": 550,
           "publishedAt": "2026-11-25T08:46:35.000Z"
         },
         {
@@ -1798,10 +1798,10 @@
           "publishedAt": "2026-04-16T09:21:56.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 456,
-      "growthSinceSnapshot": 0,
-      "lastObservedGrowthDate": "2026-11-14"
+      "growthSinceSnapshot": 10,
+      "lastObservedGrowthDate": "2026-12-05"
     },
     {
       "slug": "svetlana_kostenko",
@@ -1818,7 +1818,7 @@
       "reason": "Профильный русскоязычный кукольный автор: Вязаные куклы; BJD / шарнирные куклы.",
       "summary": "Здравствуй, дорогой гость! Я с удовольствием делюсь с тобой своими идеями по оформлению кукол, а так же мастер-классами по их изготовлению и оформлению. Все куколки связаны крючком и имеют проволочный каркас. Мастер-классы оформлены на русском языке в файлах pdf, содержат подробное описание процесса создания тела каркасной куклы, либо созданию образа.",
       "subscribers": 60,
-      "postsCount": 29,
+      "postsCount": 23,
       "lastPostAt": "2026-07-29T12:26:38.000Z",
       "lastPostTitle": "Мастер-класс по оформлению тела шарнирной куклы",
       "paymentTypes": [
@@ -1829,9 +1829,9 @@
       "minSubscriptionPromoPriceRub": null,
       "tierCount": 0,
       "tiers": [],
-      "minOneOffPriceRub": 250,
+      "minOneOffPriceRub": 350,
       "maxOneOffPriceRub": 2800,
-      "oneOffCountRecent": 19,
+      "oneOffCountRecent": 16,
       "oneOffItems": [
         {
           "title": "Мастер-класс по оформлению тела шарнирной куклы",
@@ -1859,14 +1859,14 @@
           "publishedAt": "2024-11-19T17:24:56.000Z"
         },
         {
-          "title": "Щенок померанского шпица спицами. Мастер-класс. Файл PDF",
-          "priceRub": 1200,
-          "publishedAt": "2024-08-08T14:39:14.000Z"
+          "title": "Платный материал",
+          "priceRub": 1000,
+          "publishedAt": "2024-06-10T16:06:58.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
-      "historicalSubscribers": null,
-      "growthSinceSnapshot": null,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 60,
+      "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
     },
     {
@@ -1904,7 +1904,7 @@
       "maxOneOffPriceRub": null,
       "oneOffCountRecent": 0,
       "oneOffItems": [],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -1982,9 +1982,9 @@
           "publishedAt": "2025-01-07T03:32:58.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
-      "historicalSubscribers": 15,
-      "growthSinceSnapshot": 1,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 16,
+      "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-28"
     },
     {
@@ -2027,7 +2027,7 @@
           "publishedAt": "2024-02-23T13:46:16.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -2084,7 +2084,7 @@
           "publishedAt": "2022-05-09T17:18:17.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -2158,7 +2158,7 @@
           "publishedAt": "2026-05-20T10:40:48.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 8,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -2221,7 +2221,7 @@
           "publishedAt": "2024-08-07T06:00:00.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 2,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -2277,7 +2277,7 @@
           "publishedAt": "2022-03-11T20:06:22.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 2,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -2319,7 +2319,7 @@
       "maxOneOffPriceRub": null,
       "oneOffCountRecent": 0,
       "oneOffItems": [],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -2384,7 +2384,7 @@
           "publishedAt": "2025-06-03T08:02:55.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 44,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-09-18"
@@ -2429,7 +2429,7 @@
           "publishedAt": "2023-03-16T20:02:08.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 21,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -2490,7 +2490,7 @@
           "publishedAt": "2022-07-14T06:44:14.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 22,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -2531,7 +2531,7 @@
           "publishedAt": "2025-08-22T12:18:56.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 1,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -2629,7 +2629,7 @@
           "publishedAt": "2023-07-03T09:20:45.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 1,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -2669,7 +2669,7 @@
           "publishedAt": "2024-10-16T13:21:19.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -2730,10 +2730,76 @@
           "publishedAt": "2025-10-10T13:43:09.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 3,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-10-02"
+    },
+    {
+      "slug": "vyazanyy_garderob_dlya_kukol",
+      "language": "ru",
+      "name": "Ирина",
+      "title": "Вязание спицами для кукол. Мастер- классы",
+      "boostyUrl": "https://boosty.to/vyazanyy_garderob_dlya_kukol",
+      "category": "Одежда и выкройки",
+      "topics": [
+        "Одежда и выкройки",
+        "Кастом и OOAK"
+      ],
+      "focus": "Blythe; Одежда и выкройки",
+      "reason": "Профильный русскоязычный кукольный автор: Blythe; Одежда и выкройки.",
+      "summary": "Привет! Меня зовут Ирина. Я очень люблю вязать спицами. Сначала я вязала одежду своим детям и родным. Потом меня увлекли куклы. Вот уже чуть больше 7 лет вяжу в основном на кукол. В свободное время я вяжу для них одежду и создаю мастер-классы.",
+      "subscribers": 43,
+      "postsCount": 77,
+      "lastPostAt": "2026-12-01T12:38:14.000Z",
+      "lastPostTitle": "Конверт для Бэби Борн 43 см",
+      "paymentTypes": [
+        "one-off"
+      ],
+      "minSubscriptionPriceRub": null,
+      "maxSubscriptionPriceRub": null,
+      "minSubscriptionPromoPriceRub": null,
+      "tierCount": 0,
+      "tiers": [],
+      "minOneOffPriceRub": 180,
+      "maxOneOffPriceRub": 410,
+      "oneOffCountRecent": 53,
+      "oneOffItems": [
+        {
+          "title": "Конверт для Бэби Борн 43 см",
+          "priceRub": 260,
+          "publishedAt": "2026-12-01T12:38:14.000Z"
+        },
+        {
+          "title": "МК \" Утренний\" для Бэби Борн",
+          "priceRub": 340,
+          "publishedAt": "2026-08-09T13:26:42.000Z"
+        },
+        {
+          "title": "МК \" Летний день\" для Бэби Борн",
+          "priceRub": 340,
+          "publishedAt": "2026-07-30T17:35:13.000Z"
+        },
+        {
+          "title": "МК \" НЕЖНОСТЬ\" для Оливии (28 см) и подобных пупсов",
+          "priceRub": 320,
+          "publishedAt": "2026-07-03T07:59:45.000Z"
+        },
+        {
+          "title": "МК \" ЗАЙКА\" для Антонио Хуан 26 см",
+          "priceRub": 280,
+          "publishedAt": "2026-07-03T06:26:49.000Z"
+        },
+        {
+          "title": "МК «Карапуз» для Антонио Хуан 26 см",
+          "priceRub": 310,
+          "publishedAt": "2026-07-03T06:18:44.000Z"
+        }
+      ],
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": null,
+      "growthSinceSnapshot": null,
+      "lastObservedGrowthDate": null
     },
     {
       "slug": "kuklalubimaya",
@@ -2790,7 +2856,7 @@
           "publishedAt": "2023-11-19T11:26:08.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 4,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -2830,7 +2896,7 @@
       "maxOneOffPriceRub": null,
       "oneOffCountRecent": 0,
       "oneOffItems": [],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 1,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -2895,7 +2961,7 @@
           "publishedAt": "2024-12-27T09:37:34.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 45,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-10-09"
@@ -2957,7 +3023,7 @@
           "publishedAt": "2024-04-22T11:31:24.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 1,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -3029,7 +3095,7 @@
           "publishedAt": "2026-02-13T16:05:22.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 157,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-10-09"
@@ -3094,7 +3160,7 @@
           "publishedAt": "2023-11-25T13:59:40.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 16,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-09-11"
@@ -3166,7 +3232,7 @@
           "publishedAt": "2023-02-12T05:29:27.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 3,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -3222,7 +3288,7 @@
           "publishedAt": "2022-11-18T15:30:34.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 8,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-10-02"
@@ -3291,7 +3357,7 @@
           "publishedAt": "2024-09-15T03:37:00.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 1,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -3352,7 +3418,7 @@
       "maxOneOffPriceRub": null,
       "oneOffCountRecent": 0,
       "oneOffItems": [],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 2,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -3419,7 +3485,7 @@
           "publishedAt": "2026-10-18T18:55:04.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 1,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -3437,10 +3503,10 @@
       "focus": "Вязаные куклы",
       "reason": "Профильный русскоязычный кукольный автор: Вязаные куклы.",
       "summary": "Ищешь понятные и простые мастер-классы по вязанию кукол крючком? Тогда тебе ко мне! 🤩 Меня зовут Виолетта и я с радостью научу тебя создавать прекрасных кукол своими руками 🤗",
-      "subscribers": 41,
-      "postsCount": 40,
-      "lastPostAt": "2026-10-04T08:23:20.000Z",
-      "lastPostTitle": "Мк брелок «Спасатель»",
+      "subscribers": 42,
+      "postsCount": 42,
+      "lastPostAt": "2026-12-03T08:22:19.000Z",
+      "lastPostTitle": "Мк брелок барашек «Вениамин» 14 см",
       "paymentTypes": [
         "one-off"
       ],
@@ -3451,8 +3517,18 @@
       "tiers": [],
       "minOneOffPriceRub": 240,
       "maxOneOffPriceRub": 660,
-      "oneOffCountRecent": 40,
+      "oneOffCountRecent": 42,
       "oneOffItems": [
+        {
+          "title": "Мк брелок барашек «Вениамин» 14 см",
+          "priceRub": 490,
+          "publishedAt": "2026-12-03T08:22:19.000Z"
+        },
+        {
+          "title": "Мк эльфийка «Ноэль»",
+          "priceRub": 390,
+          "publishedAt": "2026-12-03T08:20:16.000Z"
+        },
         {
           "title": "Мк брелок «Спасатель»",
           "priceRub": 490,
@@ -3472,22 +3548,12 @@
           "title": "Мк брелок «Шеф-повар»",
           "priceRub": 490,
           "publishedAt": "2026-08-31T08:38:41.000Z"
-        },
-        {
-          "title": "Мк кукла учитель",
-          "priceRub": 660,
-          "publishedAt": "2026-08-25T07:25:33.000Z"
-        },
-        {
-          "title": "Мк брелок «Стоматолог»",
-          "priceRub": 490,
-          "publishedAt": "2026-08-10T17:05:54.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 41,
-      "growthSinceSnapshot": 0,
-      "lastObservedGrowthDate": "2026-11-21"
+      "growthSinceSnapshot": 1,
+      "lastObservedGrowthDate": "2026-12-05"
     },
     {
       "slug": "dollish",
@@ -3535,7 +3601,7 @@
       "maxOneOffPriceRub": null,
       "oneOffCountRecent": 0,
       "oneOffItems": [],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -3592,9 +3658,9 @@
           "publishedAt": "2023-02-23T18:46:05.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
-      "historicalSubscribers": 34,
-      "growthSinceSnapshot": 1,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 35,
+      "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-28"
     },
     {
@@ -3632,7 +3698,7 @@
       "maxOneOffPriceRub": null,
       "oneOffCountRecent": 0,
       "oneOffItems": [],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 1,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -3688,7 +3754,7 @@
       "maxOneOffPriceRub": null,
       "oneOffCountRecent": 0,
       "oneOffItems": [],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 1,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -3708,10 +3774,10 @@
       "focus": "BJD / шарнирные куклы; Barbie / Fashion dolls; Одежда и выкройки",
       "reason": "Профильный русскоязычный кукольный автор: BJD / шарнирные куклы; Barbie / Fashion dolls; Одежда и выкройки.",
       "summary": "Привет! Меня зовут Лариса и я очень люблю играть в куклы! Особенно я люблю одевать кукол и создавать для них разные образы. И с радостью помогу сделать тоже самое вам. Мои Мастер классы написаны простым и понятным языком, с ними справится даже новичок! Если у вас возникли какие-то сложности касательно МК, вы всегда можете написать мне.",
-      "subscribers": 133,
-      "postsCount": 644,
-      "lastPostAt": "2026-11-19T07:04:21.000Z",
-      "lastPostTitle": "МК Барыня для Мии 14см",
+      "subscribers": 135,
+      "postsCount": 646,
+      "lastPostAt": "2026-12-03T09:42:27.000Z",
+      "lastPostTitle": "МК Черничный пирог для Паолы",
       "paymentTypes": [
         "subscription",
         "one-off"
@@ -3737,6 +3803,16 @@
       "oneOffCountRecent": 59,
       "oneOffItems": [
         {
+          "title": "МК Черничный пирог для Паолы",
+          "priceRub": 300,
+          "publishedAt": "2026-12-03T09:42:27.000Z"
+        },
+        {
+          "title": "МК Глафира для Мии 14см",
+          "priceRub": 400,
+          "publishedAt": "2026-11-28T10:22:16.000Z"
+        },
+        {
           "title": "МК Барыня для Мии 14см",
           "priceRub": 400,
           "publishedAt": "2026-11-19T07:04:21.000Z"
@@ -3755,22 +3831,12 @@
           "title": "МК Госпожа Метелица для Паолы",
           "priceRub": 500,
           "publishedAt": "2026-11-10T18:41:01.000Z"
-        },
-        {
-          "title": "МК Царевна для Мии 14см",
-          "priceRub": 400,
-          "publishedAt": "2026-11-08T06:54:12.000Z"
-        },
-        {
-          "title": "МК Морозко для Паолы",
-          "priceRub": 500,
-          "publishedAt": "2026-11-04T04:49:16.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 133,
-      "growthSinceSnapshot": 0,
-      "lastObservedGrowthDate": "2026-10-30"
+      "growthSinceSnapshot": 2,
+      "lastObservedGrowthDate": "2026-12-05"
     },
     {
       "slug": "lelena",
@@ -3832,7 +3898,7 @@
           "publishedAt": "2024-07-29T21:08:53.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 26,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -3907,7 +3973,7 @@
           "publishedAt": "2025-02-03T11:47:19.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 114,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-07"
@@ -3972,7 +4038,7 @@
           "publishedAt": "2026-06-10T13:27:04.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 11,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-10-02"
@@ -4059,7 +4125,7 @@
           "publishedAt": "2024-09-04T11:46:00.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 4,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -4126,7 +4192,7 @@
           "publishedAt": "2025-01-06T01:00:23.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 29,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-08-14"
@@ -4192,7 +4258,7 @@
           "publishedAt": "2022-10-03T17:23:49.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 25,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -4247,7 +4313,7 @@
           "publishedAt": "2025-05-06T11:53:53.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 1,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -4294,7 +4360,7 @@
       "maxOneOffPriceRub": null,
       "oneOffCountRecent": 0,
       "oneOffItems": [],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 129,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-21"
@@ -4312,7 +4378,7 @@
       "focus": "Одежда и выкройки",
       "reason": "Профильный русскоязычный кукольный автор: Одежда и выкройки.",
       "summary": "Добро пожаловать в мой уютный уголок на Boosty! Здесь я делюсь своим творчеством - вязаной одеждой для кукол формата Паола Рейна и подробными мастер-классами, созданными с любовью. Если Вы любите кукольную моду, хотите научиться вязать миниатюрные шедевры или просто поддержать моё дело - присоединяйтесь! Каждая подписка помогает мне творить дальше и радовать Вас новыми проектами!",
-      "subscribers": 19,
+      "subscribers": 20,
       "postsCount": 18,
       "lastPostAt": "2026-10-14T09:14:53.000Z",
       "lastPostTitle": "МК \"Нина\" для кукол мини Паола Рейна",
@@ -4359,10 +4425,10 @@
           "publishedAt": "2026-06-15T05:39:56.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 19,
-      "growthSinceSnapshot": 0,
-      "lastObservedGrowthDate": "2026-11-14"
+      "growthSinceSnapshot": 1,
+      "lastObservedGrowthDate": "2026-12-05"
     },
     {
       "slug": "barbimk",
@@ -4426,7 +4492,7 @@
           "publishedAt": "2026-06-26T08:29:36.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 181,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-14"
@@ -4467,7 +4533,7 @@
           "publishedAt": "2022-07-10T01:33:07.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 1,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -4532,7 +4598,7 @@
           "publishedAt": "2023-04-07T09:38:38.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 18,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-10-02"
@@ -4606,7 +4672,7 @@
           "publishedAt": "2024-04-08T17:51:59.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 1,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -4624,10 +4690,10 @@
       "focus": "Авторские и арт-куклы",
       "reason": "Профильный русскоязычный кукольный автор: Авторские и арт-куклы.",
       "summary": "дизайны машинной вышивки в стиле народных росписей. Основные темы: Авторские и арт-куклы.",
-      "subscribers": 144,
-      "postsCount": 256,
-      "lastPostAt": "2026-11-19T10:02:06.000Z",
-      "lastPostTitle": "Совместный проект ГИРЛЯНДА с надписью",
+      "subscribers": 145,
+      "postsCount": 258,
+      "lastPostAt": "2026-12-04T12:19:20.000Z",
+      "lastPostTitle": "Сердечная козочка ( FSL вышивка) елочная подвеска",
       "paymentTypes": [
         "subscription",
         "one-off"
@@ -4643,10 +4709,20 @@
           "promoPriceRub": null
         }
       ],
-      "minOneOffPriceRub": 500,
+      "minOneOffPriceRub": 440,
       "maxOneOffPriceRub": 1000,
       "oneOffCountRecent": 58,
       "oneOffItems": [
+        {
+          "title": "Сердечная козочка ( FSL вышивка) елочная подвеска",
+          "priceRub": 440,
+          "publishedAt": "2026-12-04T12:19:20.000Z"
+        },
+        {
+          "title": "корзина \"Золотые купола 2\"",
+          "priceRub": 550,
+          "publishedAt": "2026-11-28T08:49:00.000Z"
+        },
         {
           "title": "Дизайн салфетка \"Золотые купола\" 2 разделенная на 7 частей размером 10 на 10см",
           "priceRub": 550,
@@ -4666,22 +4742,12 @@
           "title": "салфетка \"Золотые купола\" 2 разделенная на две части размер 11см на 21см",
           "priceRub": 550,
           "publishedAt": "2026-11-05T16:38:46.000Z"
-        },
-        {
-          "title": "собака пудель ( в двух размерах)",
-          "priceRub": 600,
-          "publishedAt": "2026-10-28T03:43:44.000Z"
-        },
-        {
-          "title": "Собака чихуахуа ( в двух размерах)",
-          "priceRub": 600,
-          "publishedAt": "2026-10-28T03:42:08.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
-      "historicalSubscribers": 143,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 144,
       "growthSinceSnapshot": 1,
-      "lastObservedGrowthDate": "2026-11-28"
+      "lastObservedGrowthDate": "2026-12-05"
     },
     {
       "slug": "lorin_toys",
@@ -4743,7 +4809,7 @@
           "publishedAt": "2023-07-12T18:02:58.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 9,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-10-09"
@@ -4820,7 +4886,7 @@
           "publishedAt": "2025-06-04T07:16:40.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 122,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-08-14"
@@ -4870,7 +4936,7 @@
           "publishedAt": "2024-12-25T05:37:42.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -4922,7 +4988,7 @@
       "maxOneOffPriceRub": null,
       "oneOffCountRecent": 0,
       "oneOffItems": [],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 3,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -4962,7 +5028,7 @@
           "publishedAt": "2022-11-22T05:53:32.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 50,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -5035,7 +5101,7 @@
           "publishedAt": "2026-10-09T15:44:09.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 889,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-21"
@@ -5056,10 +5122,10 @@
       "focus": "Barbie / Fashion dolls; Одежда и выкройки; Миниатюра 1:6",
       "reason": "Профильный русскоязычный кукольный автор: Barbie / Fashion dolls; Одежда и выкройки; Миниатюра 1:6.",
       "summary": "Всем привет! Меня зовут Олеся. Я коллекционирую кукол Барби и веду об этом ютуб канал Plastic Dreams.",
-      "subscribers": 331,
-      "postsCount": 121,
-      "lastPostAt": "2026-11-27T06:45:50.000Z",
-      "lastPostTitle": "РОЗЫГРЫШ декабрь",
+      "subscribers": 330,
+      "postsCount": 122,
+      "lastPostAt": "2026-12-02T11:27:21.000Z",
+      "lastPostTitle": "Мистери бокс НОЯБРЬ",
       "paymentTypes": [
         "subscription"
       ],
@@ -5088,9 +5154,9 @@
       "maxOneOffPriceRub": null,
       "oneOffCountRecent": 0,
       "oneOffItems": [],
-      "checkedAt": "2026-11-28",
-      "historicalSubscribers": 333,
-      "growthSinceSnapshot": -2,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 331,
+      "growthSinceSnapshot": -1,
       "lastObservedGrowthDate": "2026-10-30"
     },
     {
@@ -5107,7 +5173,7 @@
       "reason": "Профильный русскоязычный кукольный автор: Коллекционирование / обзоры.",
       "summary": "Всем привет! Меня зовут Ольга. Рада вас приветствовать на своей страничке. Я коллекционирую кукол разного формата и создаю для них одежду. Здесь вы найдете мастер классы для кукол Паола Рейна, Mia nines d`Onil, Llorens и Любимые подружки. Добро пожаловать!",
       "subscribers": 52,
-      "postsCount": 75,
+      "postsCount": 59,
       "lastPostAt": "2026-11-15T09:12:35.000Z",
       "lastPostTitle": "✨Мастер класс \"Стиль города\" для кукол Паола Рейна и подобных кукол ростом 32-34см",
       "paymentTypes": [
@@ -5120,7 +5186,7 @@
       "tiers": [],
       "minOneOffPriceRub": 150,
       "maxOneOffPriceRub": 450,
-      "oneOffCountRecent": 60,
+      "oneOffCountRecent": 59,
       "oneOffItems": [
         {
           "title": "✨Мастер класс \"Стиль города\" для кукол Паола Рейна и подобных кукол ростом 32-34см",
@@ -5153,7 +5219,7 @@
           "publishedAt": "2026-10-20T16:01:31.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 52,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-21"
@@ -5171,7 +5237,7 @@
       "focus": "BJD / шарнирные куклы",
       "reason": "Профильный русскоязычный кукольный автор: BJD / шарнирные куклы.",
       "summary": "Всем привет! Меня зовут Ольга Москвина, если меня можно описать двумя-тремя словами, то хорошо подошло бы \"человек-оркестр\". Я занимаюсь куклами, художественными и шарнирными, живописью и графикой, рисую пейзажи любимых мест, картиночки из жизни, натюрморты с загадками и портреты, в качестве прокрастинации поигрываю на музыкальных инструментах. Больше всего известна, конечно, как модель.",
-      "subscribers": 15,
+      "subscribers": 14,
       "postsCount": 27,
       "lastPostAt": "2023-10-18T16:52:05.000Z",
       "lastPostTitle": "Стрелка на Стрелке",
@@ -5240,9 +5306,9 @@
           "publishedAt": "2023-09-09T19:20:49.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 15,
-      "growthSinceSnapshot": 0,
+      "growthSinceSnapshot": -1,
       "lastObservedGrowthDate": null
     },
     {
@@ -5306,9 +5372,9 @@
           "publishedAt": "2023-09-05T18:22:37.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
-      "historicalSubscribers": 29,
-      "growthSinceSnapshot": 1,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 30,
+      "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-28"
     },
     {
@@ -5325,7 +5391,7 @@
       "focus": "Одежда и выкройки",
       "reason": "Профильный русскоязычный кукольный автор: Одежда и выкройки.",
       "summary": "Hello! In my blog you will find master classes on sewing clothes and shoes for dolls Paola Reina, Ruby Red and Mia. HOW to BUY master classes on BOOSTY: 1. Select a post and pay for it. 2. After payment, you can open this post and see the description. 3. The download files are located inside the post. Just download them. ATTENTION! There are a lot of posts, not all of them are displayed on the wall.",
-      "subscribers": 247,
+      "subscribers": 248,
       "postsCount": 65,
       "lastPostAt": "2026-11-20T05:52:52.000Z",
       "lastPostTitle": "PDF ВЫКРОЙКА кигуруми \"Овечка\" для кукол PAOLA REINA",
@@ -5372,10 +5438,10 @@
           "publishedAt": "2026-01-16T11:07:26.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 247,
-      "growthSinceSnapshot": 0,
-      "lastObservedGrowthDate": "2026-11-21"
+      "growthSinceSnapshot": 1,
+      "lastObservedGrowthDate": "2026-12-05"
     },
     {
       "slug": "olinimk",
@@ -5437,9 +5503,9 @@
           "publishedAt": "2024-09-13T08:09:30.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
-      "historicalSubscribers": 177,
-      "growthSinceSnapshot": 1,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 178,
+      "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-28"
     },
     {
@@ -5503,7 +5569,7 @@
           "publishedAt": "2024-06-25T12:44:00.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 37,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -5522,8 +5588,8 @@
       "reason": "Профильный русскоязычный кукольный автор: Текстильные куклы.",
       "summary": "Привет! Меня зовут Пётр. Я работаю дизайнером человеко-машинного взаимодействия и интерфейсов более 20 лет. У меня есть хобби.",
       "subscribers": 18,
-      "postsCount": 942,
-      "lastPostAt": "2026-11-27T08:18:46.000Z",
+      "postsCount": 944,
+      "lastPostAt": "2026-12-02T13:17:18.000Z",
       "lastPostTitle": "",
       "paymentTypes": [
         "subscription"
@@ -5553,7 +5619,7 @@
       "maxOneOffPriceRub": null,
       "oneOffCountRecent": 0,
       "oneOffItems": [],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 18,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -5608,7 +5674,7 @@
       "maxOneOffPriceRub": null,
       "oneOffCountRecent": 0,
       "oneOffItems": [],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -5680,7 +5746,7 @@
           "publishedAt": "2024-06-24T05:29:51.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 64,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-10-23"
@@ -5721,7 +5787,7 @@
           "publishedAt": "2023-04-14T07:41:29.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 1,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -5771,7 +5837,7 @@
           "publishedAt": "2023-06-11T08:01:01.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 30,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -5836,7 +5902,7 @@
           "publishedAt": "2022-04-12T09:31:53.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 8,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -5901,7 +5967,7 @@
           "publishedAt": "2023-06-30T17:23:03.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 60,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-08-14"
@@ -5955,7 +6021,7 @@
           "publishedAt": "2023-07-07T16:30:42.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 3,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -5995,7 +6061,7 @@
           "publishedAt": "2022-05-05T05:46:37.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -6048,7 +6114,7 @@
           "publishedAt": "2022-11-19T08:35:05.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 3,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -6104,7 +6170,7 @@
           "publishedAt": "2022-07-11T08:44:00.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 11,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-10-09"
@@ -6166,7 +6232,7 @@
           "publishedAt": "2025-12-10T04:38:27.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -6231,7 +6297,7 @@
           "publishedAt": "2023-08-30T06:43:23.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 7,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -6249,7 +6315,7 @@
       "focus": "Одежда и выкройки",
       "reason": "Профильный русскоязычный кукольный автор: Одежда и выкройки.",
       "summary": "Вязание для кукол спицами и крючком, мастер-классы. Основные темы: Одежда и выкройки.",
-      "subscribers": 75,
+      "subscribers": 76,
       "postsCount": 26,
       "lastPostAt": "2026-11-24T05:50:05.000Z",
       "lastPostTitle": "МК \"ЗИГ-ЗАГ\" по вязанию костюма для кукол формата Paola Reina 34 см: кардиганчик, брючки, маечка (спицы 1,5 мм)",
@@ -6296,10 +6362,10 @@
           "publishedAt": "2026-07-08T06:38:17.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
-      "historicalSubscribers": 73,
-      "growthSinceSnapshot": 2,
-      "lastObservedGrowthDate": "2026-11-28"
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 75,
+      "growthSinceSnapshot": 1,
+      "lastObservedGrowthDate": "2026-12-05"
     },
     {
       "slug": "tatti_toys",
@@ -6336,7 +6402,7 @@
           "publishedAt": "2023-11-14T06:42:00.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -6376,7 +6442,7 @@
       "maxOneOffPriceRub": null,
       "oneOffCountRecent": 0,
       "oneOffItems": [],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 1,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -6395,7 +6461,7 @@
       "focus": "Текстильные куклы; Аксессуары",
       "reason": "Профильный русскоязычный кукольный автор: Текстильные куклы; Аксессуары.",
       "summary": "Дорогие друзья, рада приветствовать вас в моей маленькой творческой мастерской. Давайте знакомиться. Я - Юля и я… сапожник🙂 Изготовлением обуви для кукол я занимаюсь уже более четырёх лет. Я сама шила текстильных кукол и интерьерные игрушки, но мне сложно было найти обувь которая устраивала бы меня по качеству и цене. И тогда я начала мастерить туфельки сама.",
-      "subscribers": 5,
+      "subscribers": 6,
       "postsCount": 5,
       "lastPostAt": "2026-04-14T14:31:37.000Z",
       "lastPostTitle": "Комплект выкроек обуви для куклы Mia Nines D'ONIL (ботинки+туфли+сандалики)",
@@ -6432,10 +6498,10 @@
           "publishedAt": "2025-07-03T06:15:15.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 5,
-      "growthSinceSnapshot": 0,
-      "lastObservedGrowthDate": null
+      "growthSinceSnapshot": 1,
+      "lastObservedGrowthDate": "2026-12-05"
     },
     {
       "slug": "dolls.and.me",
@@ -6497,7 +6563,7 @@
           "publishedAt": "2025-12-31T04:53:24.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 10,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-09-11"
@@ -6515,7 +6581,7 @@
       "focus": "Вязаные куклы",
       "reason": "Профильный русскоязычный кукольный автор: Вязаные куклы.",
       "summary": "Всем привет! Меня зовут Евгения Азанова - я мастер по созданию игрушек спицами разного размера: от 10 см до 50 см.На моей странице вы найдете мастер-классы как на вязаных зверей так и на куклы в формате pdf, содержащие порядное и попетельное описание процесса создания игрушек. В моих мастер-классах много фото и видео процесса.",
-      "subscribers": 30,
+      "subscribers": 31,
       "postsCount": 43,
       "lastPostAt": "2026-05-21T09:44:10.000Z",
       "lastPostTitle": "Мк морской Лев спицами",
@@ -6562,10 +6628,10 @@
           "publishedAt": "2025-06-10T10:40:14.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 30,
-      "growthSinceSnapshot": 0,
-      "lastObservedGrowthDate": null
+      "growthSinceSnapshot": 1,
+      "lastObservedGrowthDate": "2026-12-05"
     },
     {
       "slug": "1979yu",
@@ -6628,7 +6694,7 @@
           "publishedAt": "2025-10-22T16:37:58.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 41,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-10-02"
@@ -6694,7 +6760,7 @@
           "publishedAt": "2023-03-02T15:01:41.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 10,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -6746,7 +6812,7 @@
           "publishedAt": "2022-09-07T20:03:56.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 39,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-08-21"
@@ -6801,7 +6867,7 @@
       "maxOneOffPriceRub": null,
       "oneOffCountRecent": 0,
       "oneOffItems": [],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 12,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -6846,7 +6912,7 @@
       "maxOneOffPriceRub": null,
       "oneOffCountRecent": 0,
       "oneOffItems": [],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 1,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -6892,7 +6958,7 @@
       "maxOneOffPriceRub": null,
       "oneOffCountRecent": 0,
       "oneOffItems": [],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -6933,7 +6999,7 @@
           "publishedAt": "2024-01-24T18:55:50.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 23,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-09-18"
@@ -6973,7 +7039,7 @@
           "publishedAt": "2023-07-29T13:30:49.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 3,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -7018,7 +7084,7 @@
           "publishedAt": "2022-03-28T18:34:08.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -7068,7 +7134,7 @@
           "publishedAt": "2026-02-08T12:43:52.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 1,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -7134,7 +7200,7 @@
           "publishedAt": "2023-11-09T13:26:14.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 4,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -7199,7 +7265,7 @@
           "publishedAt": "2024-09-12T17:54:54.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -7265,7 +7331,7 @@
           "publishedAt": "2022-04-09T22:19:53.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 10,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -7330,7 +7396,7 @@
           "publishedAt": "2025-02-05T11:26:35.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 151,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-10-09"
@@ -7412,7 +7478,7 @@
           "publishedAt": "2023-02-12T15:36:46.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 53,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-09-04"
@@ -7454,7 +7520,7 @@
       "maxOneOffPriceRub": null,
       "oneOffCountRecent": 0,
       "oneOffItems": [],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 37,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -7494,7 +7560,7 @@
           "publishedAt": "2022-07-30T12:44:47.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 1,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -7541,7 +7607,7 @@
           "publishedAt": "2025-12-02T16:24:04.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 1,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -7606,7 +7672,7 @@
           "publishedAt": "2023-01-30T17:02:05.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 41,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -7679,7 +7745,7 @@
           "publishedAt": "2023-09-15T07:48:47.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 1,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -7697,7 +7763,7 @@
       "focus": "Одежда и выкройки",
       "reason": "Профильный русскоязычный кукольный автор: Одежда и выкройки.",
       "summary": "Автор публикует материалы по темам: Одежда и выкройки.",
-      "subscribers": 294,
+      "subscribers": 296,
       "postsCount": 29,
       "lastPostAt": "2026-11-18T06:39:18.000Z",
       "lastPostTitle": "Мастер-класс \"Пингвинята\"",
@@ -7744,10 +7810,10 @@
           "publishedAt": "2026-03-30T06:00:39.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 294,
-      "growthSinceSnapshot": 0,
-      "lastObservedGrowthDate": "2026-11-21"
+      "growthSinceSnapshot": 2,
+      "lastObservedGrowthDate": "2026-12-05"
     },
     {
       "slug": "bersreview",
@@ -7764,10 +7830,10 @@
       "focus": "Авторские арт-куклы; Barbie / Fashion dolls; Monster High",
       "reason": "Профильный русскоязычный кукольный автор: Авторские арт-куклы; Barbie / Fashion dolls; Monster High.",
       "summary": "Всем привет! С вами Наташа Берсик. И я очень хочу оставаться с вами: продолжать выпускать видео, дарить улыбки, объединять вас вокруг кукольного хобби✨ Сейчас мы испытываем трудности и будем рады вашей поддержке. Она может выражаться в комментариях, лайках, репостах видео - это уже очень круто! На каждом уровне подписки я буду радовать вас всякими приятностями💕",
-      "subscribers": 2434,
-      "postsCount": 412,
-      "lastPostAt": "2026-11-10T14:11:12.000Z",
-      "lastPostTitle": "Кому Дракулауру с секретами в шкафу?🦇",
+      "subscribers": 2435,
+      "postsCount": 414,
+      "lastPostAt": "2026-12-02T13:32:28.000Z",
+      "lastPostTitle": "Кому Майкла Майерса Skullector?🔪🎅",
       "paymentTypes": [
         "subscription",
         "one-off"
@@ -7813,10 +7879,10 @@
           "publishedAt": "2026-07-13T17:51:18.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
-      "historicalSubscribers": 2433,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 2434,
       "growthSinceSnapshot": 1,
-      "lastObservedGrowthDate": "2026-11-28"
+      "lastObservedGrowthDate": "2026-12-05"
     },
     {
       "slug": "bibitaki",
@@ -7833,10 +7899,10 @@
       "focus": "Barbie / Fashion dolls; Одежда и выкройки; Коллекционирование / обзоры",
       "reason": "Профильный русскоязычный кукольный автор: Barbie / Fashion dolls; Одежда и выкройки; Коллекционирование / обзоры.",
       "summary": "Привет, друзья! Канал о разных, но таких прекрасных куклах! Здесь вы можете оформить подписку с ежемесячными донатами или отправить разовый донат на отдельный пост, если он вам особенно понравился.",
-      "subscribers": 44,
-      "postsCount": 63,
-      "lastPostAt": "2026-10-31T21:59:52.000Z",
-      "lastPostTitle": "Bibitaki Gazette | Ноябрь 2026 - Fashion Royalty",
+      "subscribers": 48,
+      "postsCount": 66,
+      "lastPostAt": "2026-12-01T08:46:40.000Z",
+      "lastPostTitle": "Bibitaki Gazette Декабрь 2026 - Barbie",
       "paymentTypes": [
         "subscription",
         "one-off"
@@ -7863,9 +7929,24 @@
         }
       ],
       "minOneOffPriceRub": 100,
-      "maxOneOffPriceRub": 800,
-      "oneOffCountRecent": 45,
+      "maxOneOffPriceRub": 750,
+      "oneOffCountRecent": 47,
       "oneOffItems": [
+        {
+          "title": "Bibitaki Gazette Декабрь 2026 - Barbie",
+          "priceRub": 100,
+          "publishedAt": "2026-12-01T08:46:40.000Z"
+        },
+        {
+          "title": "Bibitaki Gazette Декабрь 2026 - Poppy Parker",
+          "priceRub": 250,
+          "publishedAt": "2026-12-01T08:43:16.000Z"
+        },
+        {
+          "title": "Bibitaki Gazette Декабрь 2026 - Fashion Royalty",
+          "priceRub": 500,
+          "publishedAt": "2026-12-01T08:39:15.000Z"
+        },
         {
           "title": "Bibitaki Gazette | Ноябрь 2026 - Fashion Royalty",
           "priceRub": 500,
@@ -7880,27 +7961,12 @@
           "title": "Bibitaki Gazette | Ноябрь 2026 - Barbie",
           "priceRub": 100,
           "publishedAt": "2026-10-31T21:49:44.000Z"
-        },
-        {
-          "title": "Bibitaki Gazette Октябрь 2026 (Barbie)",
-          "priceRub": 100,
-          "publishedAt": "2026-10-01T08:38:37.000Z"
-        },
-        {
-          "title": "Bibitaki Gazette Октябрь 2026 (Poppy Parker)",
-          "priceRub": 250,
-          "publishedAt": "2026-10-01T08:31:32.000Z"
-        },
-        {
-          "title": "Bibitaki Gazette Октябрь 2026 (Fashion Royalty)",
-          "priceRub": 500,
-          "publishedAt": "2026-10-01T08:25:56.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
-      "historicalSubscribers": 43,
-      "growthSinceSnapshot": 1,
-      "lastObservedGrowthDate": "2026-11-28"
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 44,
+      "growthSinceSnapshot": 4,
+      "lastObservedGrowthDate": "2026-12-05"
     },
     {
       "slug": "bosonozhkadolls",
@@ -7971,7 +8037,7 @@
           "publishedAt": "2025-10-04T11:19:13.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 3,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -8028,7 +8094,7 @@
           "publishedAt": "2022-06-29T07:00:00.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 2,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -8068,7 +8134,7 @@
       "maxOneOffPriceRub": null,
       "oneOffCountRecent": 0,
       "oneOffItems": [],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 1,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -8147,7 +8213,7 @@
           "publishedAt": "2026-09-24T08:52:23.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 1,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-10-09"
@@ -8204,7 +8270,7 @@
       "maxOneOffPriceRub": null,
       "oneOffCountRecent": 0,
       "oneOffItems": [],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 1,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -8244,7 +8310,7 @@
       "maxOneOffPriceRub": null,
       "oneOffCountRecent": 0,
       "oneOffItems": [],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 6,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -8284,7 +8350,7 @@
       "maxOneOffPriceRub": null,
       "oneOffCountRecent": 0,
       "oneOffItems": [],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -8361,7 +8427,7 @@
           "publishedAt": "2023-10-27T05:58:11.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 2,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -8380,9 +8446,9 @@
       "reason": "Профильный русскоязычный кукольный автор: Одежда и выкройки.",
       "summary": "Привет, меня зовут Марина и я автор этой странички. Увлекаюсь жаккардовым вязанием, вяжу одежду для кукол типа Paola Reina и предлагаю вам мастер-классы. Покупая мастер-класс Вы получаете документ в формате PDF с подробными схемами жаккардовых узоров и описанием вязания. Можно оформить подписку - 200 руб в месяц и получить доступ ко множеству файлов с мастер-классами",
       "subscribers": 45,
-      "postsCount": 48,
-      "lastPostAt": "2026-09-12T13:12:40.000Z",
-      "lastPostTitle": "«Осенние листья» - описание вязания платьица и шапочки для кукол типа Паола Рейна, любимых подружек и других, подходящих по размеру",
+      "postsCount": 50,
+      "lastPostAt": "2026-12-03T10:39:19.000Z",
+      "lastPostTitle": "«Новогодний гномик» — описание вязания новогоднего комплекта для кукол типа Mia Little (мини Миа, 23 см) и других, подходящих по размеру",
       "paymentTypes": [
         "subscription",
         "one-off"
@@ -8400,8 +8466,18 @@
       ],
       "minOneOffPriceRub": 50,
       "maxOneOffPriceRub": 300,
-      "oneOffCountRecent": 48,
+      "oneOffCountRecent": 50,
       "oneOffItems": [
+        {
+          "title": "«Новогодний гномик» — описание вязания новогоднего комплекта для кукол типа Mia Little (мини Миа, 23 см) и других, подходящих по размеру",
+          "priceRub": 150,
+          "publishedAt": "2026-12-03T10:39:19.000Z"
+        },
+        {
+          "title": "«Ёлочки-иголочки» - описание вязания комплекта для кукол типа Паола Рейна",
+          "priceRub": 150,
+          "publishedAt": "2026-11-29T11:33:45.000Z"
+        },
         {
           "title": "«Осенние листья» - описание вязания платьица и шапочки для кукол типа Паола Рейна, любимых подружек и других, подходящих по размеру",
           "priceRub": 150,
@@ -8421,19 +8497,9 @@
           "title": "«Лесная лисичка» - описание вязания комплекта для кукол Паола Рейна платье + шапочка + ботиночки",
           "priceRub": 100,
           "publishedAt": "2026-08-11T15:42:04.000Z"
-        },
-        {
-          "title": "«Лесная лисичка» - описание вязания комплекта для кукол Мини Мия (23 см) платье + шапочка + шарфик",
-          "priceRub": 100,
-          "publishedAt": "2026-08-11T15:39:21.000Z"
-        },
-        {
-          "title": "\"Летняя бабочка\" - описание вязания комплекта для кукол типа Паола Рейна",
-          "priceRub": 150,
-          "publishedAt": "2026-08-11T15:37:51.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 45,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-07"
@@ -8475,7 +8541,7 @@
       "maxOneOffPriceRub": null,
       "oneOffCountRecent": 0,
       "oneOffItems": [],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 10,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -8541,7 +8607,7 @@
           "publishedAt": "2022-03-20T14:25:20.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 7,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -8607,7 +8673,7 @@
           "publishedAt": "2023-10-16T18:34:46.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 37,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-09-25"
@@ -8627,7 +8693,7 @@
       "focus": "Вязаные куклы; Одежда и выкройки; Аксессуары",
       "reason": "Профильный русскоязычный кукольный автор: Вязаные куклы; Одежда и выкройки; Аксессуары.",
       "summary": "Создаю понятные мастер-классы♥️. Основные темы: Вязаные куклы; Одежда и выкройки; Аксессуары.",
-      "subscribers": 839,
+      "subscribers": 841,
       "postsCount": 58,
       "lastPostAt": "2026-11-19T06:32:19.000Z",
       "lastPostTitle": "Мастер-класс \"Новогодние эльфы\"",
@@ -8674,10 +8740,10 @@
           "publishedAt": "2026-08-26T09:19:01.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
-      "historicalSubscribers": 835,
-      "growthSinceSnapshot": 4,
-      "lastObservedGrowthDate": "2026-11-28"
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 839,
+      "growthSinceSnapshot": 2,
+      "lastObservedGrowthDate": "2026-12-05"
     },
     {
       "slug": "dollversediaries",
@@ -8694,16 +8760,16 @@
       "focus": "Monster High; Миниатюра 1:6; Коллекционирование / обзоры",
       "reason": "Профильный русскоязычный кукольный автор: Monster High; Миниатюра 1:6; Коллекционирование / обзоры.",
       "summary": "Меня зовут Юля. На YouTube я веду канал Dollverse Diaries — обзоры, распаковки Б/У находок, кукольные фотосессии, румбоксы и вдохновение по Rainbow High/Bratz и других брендов. Для меня куклы — это анти-стресс и творчество каждый день. Если тебе близка эстетика, уют и лайтовый юмор с монтажом — добро пожаловать! Поддержка на Ko-fi помогает мне продолжать транслировать свое и повышать качество💖",
-      "subscribers": 8,
-      "postsCount": 90,
-      "lastPostAt": "2026-10-02T10:20:03.000Z",
-      "lastPostTitle": "Сигныыыыыы",
+      "subscribers": 10,
+      "postsCount": 91,
+      "lastPostAt": "2026-12-01T20:07:04.000Z",
+      "lastPostTitle": "Влог 3",
       "paymentTypes": [
         "subscription",
         "one-off"
       ],
       "minSubscriptionPriceRub": 170,
-      "maxSubscriptionPriceRub": 800,
+      "maxSubscriptionPriceRub": 600,
       "minSubscriptionPromoPriceRub": null,
       "tierCount": 3,
       "tiers": [
@@ -8719,7 +8785,7 @@
         },
         {
           "name": "Уровень 3 — Rainbow VIP",
-          "priceRub": 800,
+          "priceRub": 600,
           "promoPriceRub": null
         }
       ],
@@ -8758,10 +8824,10 @@
           "publishedAt": "2026-05-30T15:10:08.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 8,
-      "growthSinceSnapshot": 0,
-      "lastObservedGrowthDate": "2026-11-14"
+      "growthSinceSnapshot": 2,
+      "lastObservedGrowthDate": "2026-12-05"
     },
     {
       "slug": "dolly_game",
@@ -8798,7 +8864,7 @@
       "maxOneOffPriceRub": null,
       "oneOffCountRecent": 0,
       "oneOffItems": [],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -8864,7 +8930,7 @@
           "publishedAt": "2022-06-02T07:45:06.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 8,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -8929,7 +8995,7 @@
           "publishedAt": "2022-07-29T15:42:33.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 1,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -8993,7 +9059,7 @@
           "publishedAt": "2022-06-26T11:53:51.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 7,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-10-16"
@@ -9043,7 +9109,7 @@
           "publishedAt": "2023-03-24T22:35:07.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 4,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -9108,7 +9174,7 @@
           "publishedAt": "2023-11-11T10:45:01.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 7,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -9173,7 +9239,7 @@
           "publishedAt": "2025-02-25T10:05:39.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 51,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -9238,7 +9304,7 @@
           "publishedAt": "2024-10-20T07:30:09.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 14,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -9317,7 +9383,7 @@
           "publishedAt": "2025-07-12T14:50:48.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 34,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -9357,7 +9423,7 @@
           "publishedAt": "2022-08-28T17:38:00.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -9440,7 +9506,7 @@
           "publishedAt": "2024-01-10T15:04:51.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 14,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -9480,7 +9546,7 @@
           "publishedAt": "2025-08-03T10:21:11.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 2,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -9535,7 +9601,7 @@
           "publishedAt": "2024-02-16T06:12:44.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 14,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -9553,7 +9619,7 @@
       "focus": "Миниатюра 1:6",
       "reason": "Профильный русскоязычный кукольный автор: Миниатюра 1:6.",
       "summary": "Здравствуйте, уважаемый читатель! Благодарю Вас за сделанный выбор. Я занимаюсь популяризацией рукоделия. Создаю текстильные и ватные игрушки, шью, вяжу спицами и крючком, делаю брошки и украшения, рисую. Имею очень большой рукодельный архив с массой старинных журналов, книг, схем и выкроек. Консультирую, помогаю подобрать необходимые материалы, схемы, информацию по самым разным видам рукоделия.",
-      "subscribers": 16,
+      "subscribers": 17,
       "postsCount": 456,
       "lastPostAt": "2026-11-06T12:04:44.000Z",
       "lastPostTitle": "396. Делаем миниатюры из полимерной глины для кукольного домика.",
@@ -9597,10 +9663,10 @@
           "publishedAt": "2026-08-22T10:15:44.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 16,
-      "growthSinceSnapshot": 0,
-      "lastObservedGrowthDate": "2026-11-07"
+      "growthSinceSnapshot": 1,
+      "lastObservedGrowthDate": "2026-12-05"
     },
     {
       "slug": "hiodollhouse",
@@ -9671,7 +9737,7 @@
           "publishedAt": "2023-06-02T22:44:18.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 104,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-10-23"
@@ -9692,7 +9758,7 @@
       "focus": "Вязаные куклы; Текстильные куклы; BJD / шарнирные куклы",
       "reason": "Профильный русскоязычный кукольный автор: Вязаные куклы; Текстильные куклы; BJD / шарнирные куклы.",
       "summary": "Всем привет, мои дорогие любители книг и мишек тедди! Меня зовут Екатерина Небыкова. Все вы знаете меня под именем ILKA Bukinist Здесь я буду делиться с вами книгами про мишек Тедди, кукол в pdf. формате. Каждую выкройку и книгу можно оплатить без подписки! Но если хотите сэкономить, то советую подписаться на тариф Книголюб.",
-      "subscribers": 28,
+      "subscribers": 29,
       "postsCount": 80,
       "lastPostAt": "2024-03-15T14:36:00.000Z",
       "lastPostTitle": "",
@@ -9746,10 +9812,10 @@
           "publishedAt": "2022-07-28T16:43:50.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
-      "historicalSubscribers": 27,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 28,
       "growthSinceSnapshot": 1,
-      "lastObservedGrowthDate": "2026-11-28"
+      "lastObservedGrowthDate": "2026-12-05"
     },
     {
       "slug": "inna-74",
@@ -9765,7 +9831,7 @@
       "focus": "Одежда и выкройки; Коллекционирование / обзоры",
       "reason": "Профильный русскоязычный кукольный автор: Одежда и выкройки; Коллекционирование / обзоры.",
       "summary": "Добрый день, друзья! Если вы любите кукол и вязание, то нам с вами по пути! Рада видеть вас на моей страничке! Здесь вы найдете мастер-классы по вязанию на кукол разных размеров. Моя коллекция кукол растет и постоянно добавляются новые форматы: Паола Рейна, Мини Паола, Готц 36 и 50 см, Мия 23 и 30 см, Я провожу совместные проекты по вязанию в группе ВКонтакте, в конце каждого проекта Розыгрыш с подарочками.",
-      "subscribers": 47,
+      "subscribers": 48,
       "postsCount": 48,
       "lastPostAt": "2026-11-09T04:51:40.000Z",
       "lastPostTitle": "МК \"Теплые деньки\" для ини Паола Рейна 21 см",
@@ -9819,10 +9885,10 @@
           "publishedAt": "2026-07-09T10:42:54.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 47,
-      "growthSinceSnapshot": 0,
-      "lastObservedGrowthDate": "2026-08-14"
+      "growthSinceSnapshot": 1,
+      "lastObservedGrowthDate": "2026-12-05"
     },
     {
       "slug": "razdolle_by_inna",
@@ -9899,7 +9965,7 @@
           "publishedAt": "2025-01-30T12:30:02.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 8,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-10-23"
@@ -9940,7 +10006,7 @@
       "maxOneOffPriceRub": null,
       "oneOffCountRecent": 0,
       "oneOffItems": [],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 5,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-08-29"
@@ -9981,7 +10047,7 @@
           "publishedAt": "2025-07-22T08:42:09.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 4,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -10047,7 +10113,7 @@
           "publishedAt": "2026-11-15T08:48:22.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 135,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-14"
@@ -10087,7 +10153,7 @@
           "publishedAt": "2022-03-21T11:31:32.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -10138,7 +10204,7 @@
           "publishedAt": "2022-10-16T14:05:37.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 2,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -10192,7 +10258,7 @@
           "publishedAt": "2023-03-26T14:44:08.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 7,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -10257,7 +10323,7 @@
           "publishedAt": "2026-08-24T11:25:08.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 254,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-14"
@@ -10319,7 +10385,7 @@
           "publishedAt": "2024-01-23T03:21:00.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 5,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -10385,7 +10451,7 @@
           "publishedAt": "2022-09-17T11:20:27.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 20,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -10430,7 +10496,7 @@
           "publishedAt": "2023-12-27T18:40:08.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 19,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -10470,7 +10536,7 @@
           "publishedAt": "2022-12-24T20:25:30.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 16,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -10542,7 +10608,7 @@
           "publishedAt": "2025-07-15T08:23:40.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 1,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -10593,7 +10659,7 @@
       "maxOneOffPriceRub": null,
       "oneOffCountRecent": 0,
       "oneOffItems": [],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 2,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-09-04"
@@ -10643,7 +10709,7 @@
           "publishedAt": "2026-01-17T13:31:09.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 2,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -10710,7 +10776,7 @@
           "publishedAt": "2024-03-21T18:57:36.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 40,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-09-18"
@@ -10757,7 +10823,7 @@
           "publishedAt": "2023-06-06T14:34:07.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 2,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -10822,7 +10888,7 @@
           "publishedAt": "2025-10-03T12:22:31.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -10842,7 +10908,7 @@
       "focus": "BJD / шарнирные куклы; Авторские арт-куклы; Миниатюра 1:6",
       "reason": "Профильный русскоязычный кукольный автор: BJD / шарнирные куклы; Авторские арт-куклы; Миниатюра 1:6.",
       "summary": "Приветствую на моем бусти аккаунте, меня зовут Ульяна, авторской куклой занимаюсь с 2010 года. Самоучка. И далее о себе текст я удалила, так как важнее описать ситуацию со входом чтобы не было вопросов и неудобных ситуаций: по регистрации на бусти, запомните четко все свои данные(запишите где-то себе отдельно) как именно вошли первый раз в аккаунт и оплатили подписку, если входили по почте, обязательно запомните с…",
-      "subscribers": 300,
+      "subscribers": 301,
       "postsCount": 255,
       "lastPostAt": "2026-11-23T12:39:58.000Z",
       "lastPostTitle": "Глаза про которые говорила стекло",
@@ -10879,10 +10945,10 @@
       "maxOneOffPriceRub": null,
       "oneOffCountRecent": 0,
       "oneOffItems": [],
-      "checkedAt": "2026-11-28",
-      "historicalSubscribers": 301,
-      "growthSinceSnapshot": -1,
-      "lastObservedGrowthDate": "2026-11-21"
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 300,
+      "growthSinceSnapshot": 1,
+      "lastObservedGrowthDate": "2026-12-05"
     },
     {
       "slug": "luda_doll_",
@@ -10945,7 +11011,7 @@
           "publishedAt": "2024-08-25T19:49:02.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 20,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -11017,7 +11083,7 @@
           "publishedAt": "2026-03-22T15:46:07.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -11096,7 +11162,7 @@
           "publishedAt": "2023-11-01T05:09:38.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 132,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-21"
@@ -11161,7 +11227,7 @@
           "publishedAt": "2022-08-15T17:40:47.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -11224,9 +11290,9 @@
           "publishedAt": "2025-12-21T14:26:16.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
-      "historicalSubscribers": 29,
-      "growthSinceSnapshot": 1,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 30,
+      "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-28"
     },
     {
@@ -11281,7 +11347,7 @@
           "publishedAt": "2023-03-24T08:39:27.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 28,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -11329,7 +11395,7 @@
           "publishedAt": "2022-05-15T18:55:10.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 7,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -11407,9 +11473,9 @@
           "publishedAt": "2022-12-02T08:26:27.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
-      "historicalSubscribers": 153,
-      "growthSinceSnapshot": 1,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 154,
+      "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-28"
     },
     {
@@ -11466,7 +11532,7 @@
           "publishedAt": "2023-04-11T11:24:57.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -11539,7 +11605,7 @@
           "publishedAt": "2022-06-10T15:32:26.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 15,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-09-11"
@@ -11558,7 +11624,7 @@
       "focus": "Вязаные куклы; Одежда и выкройки",
       "reason": "Профильный русскоязычный кукольный автор: Вязаные куклы; Одежда и выкройки.",
       "summary": "Самые подробные МК! В результат которых не возможно не влюбиться🤩",
-      "subscribers": 468,
+      "subscribers": 469,
       "postsCount": 32,
       "lastPostAt": "2026-10-22T11:39:02.000Z",
       "lastPostTitle": "Вход в СОВМЕСТНИК",
@@ -11605,10 +11671,10 @@
           "publishedAt": "2025-06-13T07:12:59.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 468,
-      "growthSinceSnapshot": 0,
-      "lastObservedGrowthDate": "2026-11-07"
+      "growthSinceSnapshot": 1,
+      "lastObservedGrowthDate": "2026-12-05"
     },
     {
       "slug": "meliandolls",
@@ -11650,7 +11716,7 @@
           "publishedAt": "2024-08-12T10:02:44.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 6,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -11715,7 +11781,7 @@
           "publishedAt": "2026-03-28T19:10:44.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 23,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-08-14"
@@ -11734,10 +11800,10 @@
       "focus": "Barbie / Fashion dolls; Одежда и выкройки",
       "reason": "Профильный русскоязычный кукольный автор: Barbie / Fashion dolls; Одежда и выкройки.",
       "summary": "Всё, что нужно, чтобы научиться вязать одежду для любимых кукол и пупсиков, - это выбрать подходящий мастер-класс! Меня зовут Анна и я буду вашим проводником в мир миниатюрного вязания. Мои мастер-классы подходят всем, кто владеет базовыми навыками вязания крючком и на спицах. Подробные описания и много фотографий. Ограничений по количеству вопросов нет :)",
-      "subscribers": 80,
-      "postsCount": 87,
-      "lastPostAt": "2026-11-27T17:11:13.000Z",
-      "lastPostTitle": "Базовое платье для куклы Minnee",
+      "subscribers": 82,
+      "postsCount": 88,
+      "lastPostAt": "2026-12-04T09:00:00.000Z",
+      "lastPostTitle": "Полукомбинезон для Келли",
       "paymentTypes": [
         "subscription",
         "one-off"
@@ -11763,10 +11829,10 @@
           "publishedAt": "2026-11-27T17:11:13.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
-      "historicalSubscribers": 81,
-      "growthSinceSnapshot": -1,
-      "lastObservedGrowthDate": "2026-09-18"
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 80,
+      "growthSinceSnapshot": 2,
+      "lastObservedGrowthDate": "2026-12-05"
     },
     {
       "slug": "natvyazanie",
@@ -11808,7 +11874,7 @@
           "publishedAt": "2023-02-15T15:47:05.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 1,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -11874,7 +11940,7 @@
           "publishedAt": "2023-03-20T14:06:10.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 14,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -11894,9 +11960,9 @@
       "reason": "Профильный русскоязычный кукольный автор: Вязаные куклы; Одежда и выкройки.",
       "summary": "Мастер-классы по вязанию. Основные темы: Вязаные куклы; Одежда и выкройки.",
       "subscribers": 43,
-      "postsCount": 19,
-      "lastPostAt": "2026-11-25T22:40:34.000Z",
-      "lastPostTitle": "Мастер-класс Ламин Ямаль (Lamine Yamal)",
+      "postsCount": 20,
+      "lastPostAt": "2026-11-29T07:07:22.000Z",
+      "lastPostTitle": "МК Снеговичок Лёлик",
       "paymentTypes": [
         "one-off"
       ],
@@ -11907,8 +11973,13 @@
       "tiers": [],
       "minOneOffPriceRub": 310,
       "maxOneOffPriceRub": 590,
-      "oneOffCountRecent": 19,
+      "oneOffCountRecent": 20,
       "oneOffItems": [
+        {
+          "title": "МК Снеговичок Лёлик",
+          "priceRub": 350,
+          "publishedAt": "2026-11-29T07:07:22.000Z"
+        },
         {
           "title": "Мастер-класс Ламин Ямаль (Lamine Yamal)",
           "priceRub": 450,
@@ -11933,16 +12004,11 @@
           "title": "Мастер-класс «Гимнастка»",
           "priceRub": 480,
           "publishedAt": "2026-05-28T17:28:24.000Z"
-        },
-        {
-          "title": "Мастер-класс «Балерина»",
-          "priceRub": 480,
-          "publishedAt": "2026-05-16T05:42:46.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
-      "historicalSubscribers": 42,
-      "growthSinceSnapshot": 1,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 43,
+      "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-28"
     },
     {
@@ -11997,7 +12063,7 @@
           "publishedAt": "2024-07-13T20:49:54.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 15,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-09-25"
@@ -12044,7 +12110,7 @@
           "publishedAt": "2022-12-20T07:56:46.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -12064,7 +12130,7 @@
       "focus": "Текстильные куклы; Авторские арт-куклы; Аксессуары",
       "reason": "Профильный русскоязычный кукольный автор: Текстильные куклы; Авторские арт-куклы; Аксессуары.",
       "summary": "‌ Здесь про то, как создаются куклы. Подписывайтесь на мой блог и вы узнаете о том, как я придумываю новых кукольных персонажей. Как я воплощаю свои идеи технически, какие материалы использую. Можно ли зарабатывать «куклением»? И где искать источник вдохновения? Обо всём буду говорить здесь.",
-      "subscribers": 355,
+      "subscribers": 357,
       "postsCount": 156,
       "lastPostAt": "2026-10-21T18:00:48.000Z",
       "lastPostTitle": "Лепим Корнея! Для всех зрителей- подарок!",
@@ -12128,10 +12194,10 @@
           "publishedAt": "2025-05-14T17:54:15.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
-      "historicalSubscribers": 356,
-      "growthSinceSnapshot": -1,
-      "lastObservedGrowthDate": "2026-10-23"
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 355,
+      "growthSinceSnapshot": 2,
+      "lastObservedGrowthDate": "2026-12-05"
     },
     {
       "slug": "papinolya",
@@ -12193,7 +12259,7 @@
           "publishedAt": "2026-04-03T18:44:23.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 55,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -12270,7 +12336,7 @@
           "publishedAt": "2026-10-06T08:13:18.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 69,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-14"
@@ -12310,7 +12376,7 @@
       "maxOneOffPriceRub": null,
       "oneOffCountRecent": 0,
       "oneOffItems": [],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 3,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -12365,7 +12431,7 @@
           "publishedAt": "2024-01-04T20:26:52.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 46,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -12415,7 +12481,7 @@
       "maxOneOffPriceRub": null,
       "oneOffCountRecent": 0,
       "oneOffItems": [],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 56,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -12436,9 +12502,9 @@
       "reason": "Профильный русскоязычный кукольный автор: BJD / шарнирные куклы; Barbie / Fashion dolls; Monster High.",
       "summary": "Привет! Меня зовут Риоко и это мой блог. Тут мы про творчество и вдохновение, присоединяйся 🧚‍♂✨ ⭐ Я рассказываю о создании костюмов, париков, о подготовке к фотосессиям. Косплею кукольные фендомы, Дисней, игры, DC, Marvel, аниме, ориджинал и др. немного Barbie и др.).",
       "subscribers": 198,
-      "postsCount": 339,
-      "lastPostAt": "2026-11-07T21:58:39.000Z",
-      "lastPostTitle": "Розыгрыш Ноября! Кукла на Выбор. Для уровня Хитрый Лис и выше.",
+      "postsCount": 340,
+      "lastPostAt": "2026-11-30T21:09:06.000Z",
+      "lastPostTitle": "Новогодний образ. Анонс, материалы, начало работы.",
       "paymentTypes": [
         "subscription",
         "one-off"
@@ -12519,7 +12585,7 @@
           "publishedAt": "2026-03-24T17:32:45.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 198,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-14"
@@ -12585,7 +12651,7 @@
           "publishedAt": "2023-09-02T08:40:58.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 2,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -12637,7 +12703,7 @@
       "maxOneOffPriceRub": null,
       "oneOffCountRecent": 0,
       "oneOffItems": [],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -12711,7 +12777,7 @@
           "publishedAt": "2022-06-12T12:45:39.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 11,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -12776,7 +12842,7 @@
           "publishedAt": "2023-10-28T18:41:24.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 4,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -12816,7 +12882,7 @@
           "publishedAt": "2022-03-28T11:37:10.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -12881,7 +12947,7 @@
           "publishedAt": "2023-04-09T21:04:46.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 47,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -12954,7 +13020,7 @@
           "publishedAt": "2022-07-07T07:50:01.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 5,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -12973,10 +13039,10 @@
       "focus": "BJD / шарнирные куклы; Blythe; Barbie / Fashion dolls",
       "reason": "Профильный русскоязычный кукольный автор: BJD / шарнирные куклы; Blythe; Barbie / Fashion dolls.",
       "summary": "Друзья и сохоббиты! Рада приветствовать вас на моей творческой платформе Бусти! Здесь вы найдёте множество выкроек, схем и мастер-классов для ваших любимых кукол. Благодарю каждого, кто поддерживает моё творчество, — это вдохновляет меня создавать для вас всё более интересные и оригинальные фасоны.",
-      "subscribers": 259,
-      "postsCount": 251,
-      "lastPostAt": "2026-11-25T17:36:51.000Z",
-      "lastPostTitle": "Боди- корсетик для Барби пышки. Схема для вышивки + МК + ЛИЦЕНЗИЯ",
+      "subscribers": 261,
+      "postsCount": 255,
+      "lastPostAt": "2026-12-04T12:54:36.000Z",
+      "lastPostTitle": "Пальто-кейп с поясом для кукол формата 1:6. Выкройка + туториал",
       "paymentTypes": [
         "subscription",
         "one-off"
@@ -13004,8 +13070,23 @@
       ],
       "minOneOffPriceRub": 150,
       "maxOneOffPriceRub": 8800,
-      "oneOffCountRecent": 52,
+      "oneOffCountRecent": 51,
       "oneOffItems": [
+        {
+          "title": "Пальто-кейп с поясом для кукол формата 1:6. Выкройка + туториал",
+          "priceRub": 450,
+          "publishedAt": "2026-12-04T12:54:36.000Z"
+        },
+        {
+          "title": "Нижнее бельё для Поппи Паркер, Тулябель, Мизи ( изящное тело). Схема + МК + Лицензия",
+          "priceRub": 5600,
+          "publishedAt": "2026-12-03T12:14:07.000Z"
+        },
+        {
+          "title": "Длинное пальто унисекс для кукол формата 1:6. Выкройка + МК",
+          "priceRub": 1200,
+          "publishedAt": "2026-11-29T18:18:15.000Z"
+        },
         {
           "title": "Боди- корсетик для Барби пышки. Схема для вышивки + МК + ЛИЦЕНЗИЯ",
           "priceRub": 4000,
@@ -13020,27 +13101,12 @@
           "title": "Приталенное пальто для кукол Sugarbone, Popovy Sisters. Выкройка + МК",
           "priceRub": 1500,
           "publishedAt": "2026-11-19T17:22:01.000Z"
-        },
-        {
-          "title": "Пальтишко для Венеры (Popovy Sisters 1:4 doll)",
-          "priceRub": 1500,
-          "publishedAt": "2026-11-13T21:37:19.000Z"
-        },
-        {
-          "title": "Кожаные брюки для Адониса. Выкройка + МК",
-          "priceRub": 600,
-          "publishedAt": "2026-11-11T16:39:14.000Z"
-        },
-        {
-          "title": "Пальто для кукол формата 1:4. Выкройка + МК",
-          "priceRub": 1500,
-          "publishedAt": "2026-11-09T14:09:08.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 259,
-      "growthSinceSnapshot": 0,
-      "lastObservedGrowthDate": "2026-11-07"
+      "growthSinceSnapshot": 2,
+      "lastObservedGrowthDate": "2026-12-05"
     },
     {
       "slug": "tatiday",
@@ -13102,9 +13168,9 @@
           "publishedAt": "2023-12-11T14:18:55.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
-      "historicalSubscribers": 79,
-      "growthSinceSnapshot": 1,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 80,
+      "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-28"
     },
     {
@@ -13165,7 +13231,7 @@
           "publishedAt": "2023-02-07T17:45:14.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 1,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -13205,7 +13271,7 @@
           "publishedAt": "2026-08-05T19:39:31.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 1,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -13271,7 +13337,7 @@
           "publishedAt": "2022-11-07T16:55:56.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 13,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-08-14"
@@ -13325,7 +13391,7 @@
           "publishedAt": "2023-03-21T21:48:39.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -13398,7 +13464,7 @@
           "publishedAt": "2022-12-26T19:06:50.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 42,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -13445,7 +13511,7 @@
           "publishedAt": "2023-05-11T09:10:19.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 5,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -13510,7 +13576,7 @@
           "publishedAt": "2025-09-15T11:00:58.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 1,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -13550,7 +13616,7 @@
       "maxOneOffPriceRub": null,
       "oneOffCountRecent": 0,
       "oneOffItems": [],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -13604,7 +13670,7 @@
           "publishedAt": "2022-12-17T14:15:01.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -13623,9 +13689,9 @@
       "reason": "Профильный русскоязычный кукольный автор: Вязаные куклы.",
       "summary": "Всем привет! Меня зовут Ксюша и я придумываю и вяжу игрушки крючком и ооочень люблю это дело! Здесь вы найдете бесплатные описания игрушек, мастер-классы по вязанию кукол и других интересных персонажей. В подписке \"Поддержать творчество\" также доступны эксклюзивные мастер-классы и новые МК месяца! Желаю вам приятного творчества!",
       "subscribers": 80,
-      "postsCount": 74,
-      "lastPostAt": "2026-11-07T21:46:08.000Z",
-      "lastPostTitle": "Мастер-класс Коралина 2026",
+      "postsCount": 76,
+      "lastPostAt": "2026-12-01T21:58:05.000Z",
+      "lastPostTitle": "Журнал «Между рядами» 🧶 декабрь 2026",
       "paymentTypes": [
         "subscription",
         "one-off"
@@ -13641,10 +13707,15 @@
           "promoPriceRub": null
         }
       ],
-      "minOneOffPriceRub": 190,
+      "minOneOffPriceRub": 290,
       "maxOneOffPriceRub": 600,
-      "oneOffCountRecent": 31,
+      "oneOffCountRecent": 30,
       "oneOffItems": [
+        {
+          "title": "Предзаказ мастер-класса «Снежка» 6.12.2026",
+          "priceRub": 290,
+          "publishedAt": "2026-11-29T15:11:20.000Z"
+        },
         {
           "title": "Мастер-класс Коралина 2026",
           "priceRub": 390,
@@ -13669,14 +13740,9 @@
           "title": "МК \"Вредина\"🎀",
           "priceRub": 450,
           "publishedAt": "2026-08-08T08:50:59.000Z"
-        },
-        {
-          "title": "Мастер-класс \"Арнольд\"",
-          "priceRub": 510,
-          "publishedAt": "2026-07-07T17:42:30.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 80,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-07"
@@ -13742,9 +13808,9 @@
           "publishedAt": "2025-06-28T07:29:28.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
-      "historicalSubscribers": 49,
-      "growthSinceSnapshot": 2,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 51,
+      "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-28"
     },
     {
@@ -13762,7 +13828,7 @@
       "focus": "BJD / шарнирные куклы; Авторские арт-куклы; Одежда и выкройки",
       "reason": "Профильный русскоязычный кукольный автор: BJD / шарнирные куклы; Авторские арт-куклы; Одежда и выкройки.",
       "summary": "Доброго времени суток! Для тех, кто решит поддержать меня и моё творчество я предоставлю доступ к моим эксклюзивным мастер-классам и секретам создания авторских кукол моей тематики! - МК по всевозможным частям скульптуры животных, антропоморфов: крылья, реалистичные головы и т.д. - МК по мягким телам разных кукол антропоморфов, по которым я создаю наборы для самостоятельного создания.",
-      "subscribers": 37,
+      "subscribers": 36,
       "postsCount": 59,
       "lastPostAt": "2026-11-24T08:11:16.000Z",
       "lastPostTitle": "Создала музыкальную группу",
@@ -13826,9 +13892,9 @@
           "publishedAt": "2024-02-08T13:37:51.000Z"
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 37,
-      "growthSinceSnapshot": 0,
+      "growthSinceSnapshot": -1,
       "lastObservedGrowthDate": "2026-11-14"
     }
   ]

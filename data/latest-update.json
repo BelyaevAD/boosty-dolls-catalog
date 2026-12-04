@@ -1,23 +1,23 @@
 {
   "schemaVersion": 2,
-  "checkedAt": "2026-11-28",
-  "metricsCheckedAt": "2026-11-28",
-  "previousChannelCount": 227,
-  "channelCount": 228,
-  "candidateCount": 5881,
-  "discoveredCount": 182,
+  "checkedAt": "2026-12-05",
+  "metricsCheckedAt": "2026-12-05",
+  "previousChannelCount": 228,
+  "channelCount": 229,
+  "candidateCount": 5885,
+  "discoveredCount": 4,
   "checkedCandidateCount": 250,
   "maxNewChannels": 200,
   "hardNewChannelLimit": 200,
-  "prefilteredCount": 40,
-  "pendingCount": 310,
+  "prefilteredCount": 20,
+  "pendingCount": 309,
   "totalOutstandingFetchErrors": 0,
   "manualExclusionCount": 34,
-  "terminalNotFoundCount": 0,
+  "terminalNotFoundCount": 8,
   "qualifiedDeferredCount": 0,
   "qualifiedDeferred": [],
   "added": [
-    "svetlana_kostenko"
+    "vyazanyy_garderob_dlya_kukol"
   ],
   "removed": [],
   "errors": []
