@@ -1,24 +1,22 @@
 {
   "schemaVersion": 2,
-  "checkedAt": "2026-12-05",
-  "metricsCheckedAt": "2026-12-05",
-  "previousChannelCount": 228,
+  "checkedAt": "2026-12-12",
+  "metricsCheckedAt": "2026-12-12",
+  "previousChannelCount": 229,
   "channelCount": 229,
-  "candidateCount": 5885,
-  "discoveredCount": 4,
+  "candidateCount": 5892,
+  "discoveredCount": 7,
   "checkedCandidateCount": 250,
   "maxNewChannels": 200,
   "hardNewChannelLimit": 200,
-  "prefilteredCount": 20,
-  "pendingCount": 309,
+  "prefilteredCount": 32,
+  "pendingCount": 313,
   "totalOutstandingFetchErrors": 0,
   "manualExclusionCount": 34,
-  "terminalNotFoundCount": 8,
+  "terminalNotFoundCount": 9,
   "qualifiedDeferredCount": 0,
   "qualifiedDeferred": [],
-  "added": [
-    "vyazanyy_garderob_dlya_kukol"
-  ],
+  "added": [],
   "removed": [],
   "errors": []
 }
