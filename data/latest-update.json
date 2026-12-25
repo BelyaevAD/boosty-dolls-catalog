@@ -1,24 +1,22 @@
 {
   "schemaVersion": 2,
-  "checkedAt": "2026-12-18",
-  "metricsCheckedAt": "2026-12-18",
-  "previousChannelCount": 229,
+  "checkedAt": "2026-12-26",
+  "metricsCheckedAt": "2026-12-26",
+  "previousChannelCount": 230,
   "channelCount": 230,
-  "candidateCount": 5961,
-  "discoveredCount": 69,
+  "candidateCount": 5967,
+  "discoveredCount": 6,
   "checkedCandidateCount": 250,
   "maxNewChannels": 200,
   "hardNewChannelLimit": 200,
-  "prefilteredCount": 25,
-  "pendingCount": 372,
+  "prefilteredCount": 80,
+  "pendingCount": 311,
   "totalOutstandingFetchErrors": 0,
   "manualExclusionCount": 34,
-  "terminalNotFoundCount": 7,
+  "terminalNotFoundCount": 6,
   "qualifiedDeferredCount": 0,
   "qualifiedDeferred": [],
-  "added": [
-    "dollromance"
-  ],
+  "added": [],
   "removed": [],
   "errors": []
 }
